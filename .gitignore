@@ -1,0 +1,31 @@
+# Python virtualenv
+venv/
+__pycache__/
+*.pyc
+
+# Сторонний клон bkerler/edl (ставится по инструкции в REDMI-7A-DIAGNOSIS.md,
+# наше исправление — в edl-seriallib-fix.patch)
+edl-tool/
+
+# Прошивка Xiaomi (~3.4 ГБ, проприетарная) и извлечённые из неё файлы
+*.tgz
+*.tar
+*.zip
+loader-official/
+pine_global_images_*/
+*.mbn
+*.bin
+*.img
+*.elf
+
+# Дампы с устройства (если будут)
+*.dump
+gpt_*.bin
+
+# Системное / редакторы
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
+.claude/

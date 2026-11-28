@@ -1,0 +1,12 @@
+diff --git a/edlclient/Library/Connection/seriallib.py b/edlclient/Library/Connection/seriallib.py
+index ad7adc0..79a4f45 100755
+--- a/edlclient/Library/Connection/seriallib.py
++++ b/edlclient/Library/Connection/seriallib.py
+@@ -6,6 +6,7 @@
+ # !!!!! If you use this code in commercial products, your product is automatically
+ # GPLv3 and has to be open sourced under GPLv3 as well. !!!!!
+ import sys
++from types import ModuleType
+ 
+ termios: ModuleType | None = None
+ if not sys.platform.startswith('win32'):
